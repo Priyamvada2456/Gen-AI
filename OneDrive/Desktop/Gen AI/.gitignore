@@ -1,0 +1,22 @@
+# Ignore executables
+*.exe
+
+# Ignore Python
+python/
+
+# Ignore large folders
+quakejs/
+story/
+realtime-aggregator/
+postgresql_15.exe
+
+# Ignore Node junk
+node_modules/
+dist/
+
+# Ignore system junk
+.DS_Store
+Thumbs.db
+
+# Ignore OneDrive temp
+~$*
